@@ -323,3 +323,172 @@
     background: linear-gradient(135deg, var(--primary-500) 0%, var(--luxury-500) 100%);
   }
 }
+
+/* Scoped styles for ESTARRA Experience Homepage */
+.experience-root {
+  background-color: #FDF9F6;
+  color: #1F1A24;
+  background-image:
+    linear-gradient(to right, rgba(59, 20, 83, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 20, 83, 0.035) 1px, transparent 1px);
+  background-size: 32px 32px;
+  overflow-x: hidden;
+}
+
+.experience-root h1,
+.experience-root h2,
+.experience-root h3,
+.experience-root h4,
+.experience-root h5,
+.experience-root h6 {
+  font-family: inherit;
+}
+
+.experience-root .font-serif {
+  font-family: var(--font-playfair), 'Playfair Display', Georgia, serif;
+}
+
+.experience-root .text-muted {
+  color: #5D5366;
+}
+
+.experience-root .view-section {
+  display: none;
+  animation: expFadeIn 0.28s ease-out;
+}
+.experience-root .view-section.active {
+  display: block;
+}
+@keyframes expFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.experience-root .nav-btn.active {
+  color: #C2187A;
+  background-color: #FBE8F3;
+}
+.experience-root .chip-btn.active {
+  background-color: #3B1453;
+  color: #FFFFFF;
+  border-color: #3B1453;
+}
+.experience-root .problem-card.active {
+  border-color: #C2187A;
+  background-color: #FBE8F3;
+  box-shadow: 0 8px 20px -10px rgba(194, 24, 122, 0.35);
+}
+
+.experience-root .villa-stage-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.03);
+  transition: opacity 0.55s ease, transform 0.7s ease, filter 0.45s ease;
+  pointer-events: none;
+}
+.experience-root .villa-stage-img.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.experience-root .orbit-scene {
+  perspective: 1200px;
+  user-select: none;
+  touch-action: pan-y;
+}
+.experience-root .orbit-card {
+  transform-style: preserve-3d;
+  transition: transform 0.14s ease-out;
+  will-change: transform;
+}
+
+.experience-root .hotspot-dot {
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: rgba(194, 24, 122, 0.92);
+  border: 2px solid #FFFFFF;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 0 rgba(194, 24, 122, 0.65);
+  animation: pulseHotspot 2.2s infinite;
+  cursor: pointer;
+  z-index: 20;
+}
+@keyframes pulseHotspot {
+  0% { box-shadow: 0 0 0 0 rgba(194, 24, 122, 0.6); }
+  70% { box-shadow: 0 0 0 11px rgba(194, 24, 122, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(194, 24, 122, 0); }
+}
+
+.experience-root .ba-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  user-select: none;
+  touch-action: pan-y;
+}
+.experience-root .ba-after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.experience-root .ba-before-wrap {
+  position: absolute;
+  inset: 0;
+  width: 50%;
+  overflow: hidden;
+  border-right: 3px solid #FFFFFF;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.28);
+}
+.experience-root .ba-before-wrap img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+.experience-root .ba-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 38px;
+  height: 38px;
+  border-radius: 9999px;
+  background: #3B1453;
+  border: 3px solid #FFFFFF;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.experience-root .range-estarra {
+  accent-color: #C2187A;
+}
+
+.experience-root .toast-enter {
+  animation: toastSlide 0.25s ease-out;
+}
+@keyframes toastSlide {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}

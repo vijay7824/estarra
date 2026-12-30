@@ -172,7 +172,7 @@ export default function PackagesSection() {
             </p>
           </div>
           <a
-            href="/experience/index.html"
+            href="/"
             className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-sm shrink-0 transition-colors"
           >
             <Compass className="w-4 h-4" />

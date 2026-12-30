@@ -1,0 +1,1036 @@
+<div class="experience-root font-sans antialiased text-ink min-h-screen flex flex-col">
+<!-- Top Utility Bar -->
+  <div class="bg-plumDark text-white/90 text-xs py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-magenta"></i> Lucknow &amp; Nearby Areas Only</span>
+        <span class="hidden sm:inline text-white/40">|</span>
+        <span class="hidden sm:inline-flex items-center gap-1.5"><i data-lucide="clock" class="w-3.5 h-3.5 text-magenta"></i> Mon–Sun · 9 AM – 7 PM</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+917800074443" class="hover:text-white inline-flex items-center gap-1 font-medium">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-magenta"></i> +91 78000 74443
+        </a>
+        <a href="mailto:info@estarra.in" class="hidden md:inline-flex hover:text-white items-center gap-1">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-magenta"></i> info@estarra.in
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Single-Line Navbar -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-plum/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <button type="button" data-nav="home" class="flex items-center gap-2.5 text-left shrink-0 focus:outline-none">
+        <div class="w-9 h-9 rounded-xl bg-plum flex items-center justify-center shadow-sm">
+          <span class="font-serif text-white text-lg font-bold leading-none">E</span>
+        </div>
+        <div class="leading-tight">
+          <div class="font-extrabold tracking-[0.14em] text-plum text-lg leading-none">ESTARRA</div>
+          <div class="text-[10px] font-medium text-magenta tracking-wider mt-0.5">Shine higher</div>
+        </div>
+      </button>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-0.5 xl:gap-1" aria-label="Main navigation">
+        <button type="button" data-nav="home" class="nav-btn active px-2.5 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-semibold text-plum hover:bg-plum/5 transition whitespace-nowrap">Home</button>
+        <button type="button" data-nav="hub" class="nav-btn px-2.5 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-semibold text-plum hover:bg-plum/5 transition whitespace-nowrap">Knowledge Hub (A–N)</button>
+        <button type="button" data-nav="tools" class="nav-btn px-2.5 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-semibold text-plum hover:bg-plum/5 transition whitespace-nowrap">Smart Tools</button>
+        <button type="button" data-nav="services" class="nav-btn px-2.5 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-semibold text-plum hover:bg-plum/5 transition whitespace-nowrap">Services &amp; Areas</button>
+        <div class="relative" id="seoDropdownWrap">
+          <button id="seoDropdownBtn" type="button" aria-expanded="false" class="inline-flex items-center gap-1 px-2.5 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-semibold text-plum hover:bg-plum/5 transition whitespace-nowrap">
+            Lucknow Services
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-magenta"></i>
+          </button>
+          <div id="seoDropdownMenu" class="hidden absolute right-0 top-full mt-2 w-72 rounded-2xl bg-white border border-plum/15 shadow-2xl p-2 z-50">
+            <div class="px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-magenta">Lucknow Specialized Pages</div>
+            <a href="/house-construction-cost-lucknow" class="block px-3 py-2 rounded-xl text-xs font-semibold text-plum hover:bg-magentaLight hover:text-magenta transition">Construction Cost Calculator (2026)</a>
+            <a href="/residential-construction-lucknow" class="block px-3 py-2 rounded-xl text-xs font-semibold text-plum hover:bg-magentaLight hover:text-magenta transition">Residential Construction</a>
+            <a href="/turnkey-construction-lucknow" class="block px-3 py-2 rounded-xl text-xs font-semibold text-plum hover:bg-magentaLight hover:text-magenta transition">Turnkey Construction (Plot to Keys)</a>
+            <a href="/villa-construction-lucknow" class="block px-3 py-2 rounded-xl text-xs font-semibold text-plum hover:bg-magentaLight hover:text-magenta transition">Luxury Villa Construction</a>
+            <a href="/commercial-construction-lucknow" class="block px-3 py-2 rounded-xl text-xs font-semibold text-plum hover:bg-magentaLight hover:text-magenta transition">Commercial Building Construction</a>
+            <a href="/architecture-planning-lucknow" class="block px-3 py-2 rounded-xl text-xs font-semibold text-plum hover:bg-magentaLight hover:text-magenta transition">Architecture &amp; 3D Planning</a>
+            <a href="/interior-design-lucknow" class="block px-3 py-2 rounded-xl text-xs font-semibold text-plum hover:bg-magentaLight hover:text-magenta transition">Interior Design &amp; Execution</a>
+            <a href="/renovation-remodeling-lucknow" class="block px-3 py-2 rounded-xl text-xs font-semibold text-plum hover:bg-magentaLight hover:text-magenta transition">Renovation &amp; Remodeling</a>
+            <a href="/project-management-consulting-lucknow" class="block px-3 py-2 rounded-xl text-xs font-semibold text-plum hover:bg-magentaLight hover:text-magenta transition">Project Management &amp; Consulting</a>
+            <a href="/home-building-guide-lucknow" class="block px-3 py-2 rounded-xl text-xs font-semibold text-plum hover:bg-magentaLight hover:text-magenta transition">Home Building Guide Lucknow</a>
+          </div>
+        </div>
+        <button type="button" data-nav="tracker" class="nav-btn px-2.5 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-semibold text-plum hover:bg-plum/5 transition whitespace-nowrap">Client Tracker</button>
+        <button type="button" data-nav="contact" class="nav-btn px-2.5 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-semibold text-plum hover:bg-plum/5 transition whitespace-nowrap">Contact</button>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="https://wa.me/917800074443?text=Hello%20ESTARRA%2C%20I%20would%20like%20to%20book%20a%20Free%20Site%20Visit%20in%20Lucknow." target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-1.5 bg-plum hover:bg-plumDark text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition">
+          <i data-lucide="message-circle" class="w-4 h-4 text-magenta"></i> Free Site Visit
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg border border-plum/15 text-plum hover:bg-plum/5">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-plum/10 px-4 py-3 space-y-1 shadow-lg max-h-[80vh] overflow-y-auto">
+      <button type="button" data-nav="home" class="nav-btn active w-full text-left px-4 py-2.5 rounded-lg text-sm font-semibold text-plum">Home</button>
+      <button type="button" data-nav="hub" class="nav-btn w-full text-left px-4 py-2.5 rounded-lg text-sm font-semibold text-plum">Knowledge Hub (A–N)</button>
+      <button type="button" data-nav="tools" class="nav-btn w-full text-left px-4 py-2.5 rounded-lg text-sm font-semibold text-plum">Smart Tools</button>
+      <button type="button" data-nav="services" class="nav-btn w-full text-left px-4 py-2.5 rounded-lg text-sm font-semibold text-plum">Services &amp; Areas</button>
+      <div class="pt-1 pb-1">
+        <button id="mobileSeoBtn" type="button" class="w-full flex items-center justify-between px-4 py-2.5 rounded-lg text-sm font-semibold text-plum hover:bg-plum/5">
+          <span>Lucknow Services (10 Pages)</span>
+          <i data-lucide="chevron-down" class="w-4 h-4 text-magenta"></i>
+        </button>
+        <div id="mobileSeoList" class="hidden pl-4 pr-2 py-1 space-y-1 border-l-2 border-magenta/30 ml-4">
+          <a href="/house-construction-cost-lucknow" class="block py-1.5 px-2 text-xs font-semibold text-plum hover:text-magenta">Construction Cost Calculator</a>
+          <a href="/residential-construction-lucknow" class="block py-1.5 px-2 text-xs font-semibold text-plum hover:text-magenta">Residential Construction</a>
+          <a href="/turnkey-construction-lucknow" class="block py-1.5 px-2 text-xs font-semibold text-plum hover:text-magenta">Turnkey Construction</a>
+          <a href="/villa-construction-lucknow" class="block py-1.5 px-2 text-xs font-semibold text-plum hover:text-magenta">Villa Construction</a>
+          <a href="/commercial-construction-lucknow" class="block py-1.5 px-2 text-xs font-semibold text-plum hover:text-magenta">Commercial Construction</a>
+          <a href="/architecture-planning-lucknow" class="block py-1.5 px-2 text-xs font-semibold text-plum hover:text-magenta">Architecture &amp; Planning</a>
+          <a href="/interior-design-lucknow" class="block py-1.5 px-2 text-xs font-semibold text-plum hover:text-magenta">Interior Design</a>
+          <a href="/renovation-remodeling-lucknow" class="block py-1.5 px-2 text-xs font-semibold text-plum hover:text-magenta">Renovation &amp; Remodeling</a>
+          <a href="/project-management-consulting-lucknow" class="block py-1.5 px-2 text-xs font-semibold text-plum hover:text-magenta">Project Management &amp; PMC</a>
+          <a href="/home-building-guide-lucknow" class="block py-1.5 px-2 text-xs font-semibold text-plum hover:text-magenta">Home Building Guide</a>
+        </div>
+      </div>
+      <button type="button" data-nav="tracker" class="nav-btn w-full text-left px-4 py-2.5 rounded-lg text-sm font-semibold text-plum">Client Tracker</button>
+      <button type="button" data-nav="contact" class="nav-btn w-full text-left px-4 py-2.5 rounded-lg text-sm font-semibold text-plum">Contact</button>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- ==================== VIEW 1: HOME ==================== -->
+    <section id="view-home" class="view-section active">
+      <!-- Hero -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-8 pb-12 lg:pt-12 lg:pb-16">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <div class="lg:col-span-6 space-y-5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-magentaLight border border-magenta/20 text-magenta text-xs font-semibold">
+              <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Designed. Engineered. Executed. · Lucknow
+            </div>
+            <h1 class="font-serif text-3xl sm:text-5xl font-bold text-plum leading-tight">
+              Build Your Home with <span class="text-magenta">Engineering</span>, Not Guesswork.
+            </h1>
+            <p class="text-muted text-base sm:text-lg leading-relaxed">
+              ESTARRA is a Lucknow-based, engineering-led construction company delivering homes and commercial buildings from plot to possession — backed by documented quality checks, IS-code discipline, and direct civil engineer accountability.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-1">
+              <button type="button" data-scroll="home-lead-form" class="inline-flex items-center gap-2 bg-plum hover:bg-plumDark text-white font-semibold px-6 py-3 rounded-xl shadow-md transition">
+                <i data-lucide="calendar-check" class="w-4 h-4 text-magenta"></i> Book Free Site Visit
+              </button>
+              <a href="https://wa.me/917800074443?text=Hello%20ESTARRA%2C%20mujhe%20Lucknow%20mein%20construction%20ke%20liye%20Free%20Site%20Visit%20chahiye." target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white hover:bg-magentaLight border border-plum/20 text-plum font-semibold px-6 py-3 rounded-xl transition">
+                <i data-lucide="message-circle" class="w-4 h-4 text-magenta"></i> WhatsApp Now
+              </a>
+            </div>
+            <p class="text-xs text-muted flex items-center gap-1.5">
+              <i data-lucide="info" class="w-3.5 h-3.5 text-plum/60"></i> Custom written quotation provided after plot visit &amp; approved drawings. No surprise pricing.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="bg-white p-2.5 rounded-2xl shadow-xl border border-plum/10">
+              <img src="/experience-assets/villa-1.jpg" alt="Contemporary residential villa architectural concept for Lucknow" class="w-full h-auto rounded-xl object-cover aspect-video" />
+              <div class="flex items-center justify-between px-2 pt-2.5 pb-1 text-[11px] text-muted">
+                <span>Artist's Impression — Illustrative Architectural Concept</span>
+                <span class="font-semibold text-plum">Lucknow &amp; Nearby</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust Strip -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
+          <div class="bg-white rounded-2xl p-5 border border-plum/10 shadow-sm">
+            <div class="text-2xl sm:text-3xl font-extrabold text-plum">16+ Yrs</div>
+            <div class="text-xs sm:text-sm text-muted mt-1">Founder's civil engineering &amp; site experience</div>
+          </div>
+          <div class="bg-white rounded-2xl p-5 border border-plum/10 shadow-sm">
+            <div class="text-2xl sm:text-3xl font-extrabold text-plum">Since 2015</div>
+            <div class="text-xs sm:text-sm text-muted mt-1">ESTARRA serving families in Lucknow</div>
+          </div>
+          <div class="bg-white rounded-2xl p-5 border border-plum/10 shadow-sm">
+            <div class="text-2xl sm:text-3xl font-extrabold text-magenta">A–N Guide</div>
+            <div class="text-xs sm:text-sm text-muted mt-1">14 documented QA stages &amp; IS-code checks</div>
+          </div>
+          <div class="bg-white rounded-2xl p-5 border border-plum/10 shadow-sm">
+            <div class="text-2xl sm:text-3xl font-extrabold text-plum">100 Days</div>
+            <div class="text-xs sm:text-sm text-muted mt-1">Live construction truth video series</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll-to-Build Villa & Interactive 360° Showcase -->
+      <div id="villaShowcaseSection" class="max-w-7xl mx-auto px-4 sm:px-6 pb-14">
+        <div class="bg-white rounded-3xl p-5 sm:p-8 shadow-xl border border-plum/10">
+          <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-6">
+            <div>
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-magenta">
+                <i data-lucide="layers" class="w-3.5 h-3.5"></i> Interactive Build Experience
+              </span>
+              <h2 class="font-serif text-2xl sm:text-4xl font-bold text-plum mt-1">Watch a Villa Built — Foundation to Finishing</h2>
+              <p class="text-xs sm:text-sm text-muted mt-1 max-w-2xl">
+                Scroll, scrub the slider, or switch to <strong>360° Interactive View</strong> to explore every structural layer from excavation to possession.
+              </p>
+            </div>
+            <div class="inline-flex bg-cream p-1 rounded-xl border border-plum/15 self-start">
+              <button id="modeBuildBtn" type="button" class="px-4 py-2 rounded-lg text-xs font-bold bg-plum text-white shadow-sm transition">Build Stages (Scroll)</button>
+              <button id="mode360Btn" type="button" class="px-4 py-2 rounded-lg text-xs font-bold text-plum hover:bg-plum/5 transition inline-flex items-center gap-1.5">
+                <i data-lucide="rotate-3d" class="w-3.5 h-3.5 text-magenta"></i> 360° Interactive View
+              </button>
+            </div>
+          </div>
+
+          <!-- MODE A: FOUNDATION TO FINISHING SCROLL-BUILD -->
+          <div id="villaBuildMode">
+            <div class="relative w-full aspect-[16/9] rounded-2xl overflow-hidden bg-plumDark border border-plum/10 shadow-inner">
+              <img id="villaImg0" src="/experience-assets/villa-2.jpg" alt="Stage 1 Foundation and Plinth construction illustration" class="villa-stage-img active" />
+              <img id="villaImg1" src="/experience-assets/villa-3.jpg" alt="Stage 2 RCC Structure and Brickwork construction illustration" class="villa-stage-img" />
+              <img id="villaImg2" src="/experience-assets/villa-4.jpg" alt="Stage 3 Plaster and Window Envelope illustration" class="villa-stage-img" />
+              <img id="villaImg3" src="/experience-assets/villa-1.jpg" alt="Stage 4 Finished Luxury Villa concept illustration" class="villa-stage-img" />
+
+              <!-- Top Floating Stage Badge -->
+              <div class="absolute top-3 left-3 sm:top-4 sm:left-4 bg-plumDark/85 backdrop-blur-md text-white px-3.5 py-2 rounded-xl border border-white/15">
+                <div id="villaStageTag" class="text-[10px] font-bold uppercase tracking-wider text-magentaLight">Stage 01 / 04 · 25% Complete</div>
+                <div id="villaStageName" class="text-sm sm:text-base font-bold leading-tight">Foundation &amp; Plinth</div>
+              </div>
+
+              <!-- Auto-play Toggle -->
+              <button id="villaPlayBtn" type="button" class="absolute top-3 right-3 sm:top-4 sm:right-4 bg-white/90 hover:bg-white text-plum text-xs font-bold px-3.5 py-2 rounded-xl shadow inline-flex items-center gap-1.5 transition">
+                <i data-lucide="play" class="w-3.5 h-3.5 text-magenta"></i> Auto-Build
+              </button>
+
+              <!-- Bottom Progress Bar -->
+              <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/75 via-black/35 to-transparent px-4 py-3 sm:py-4">
+                <div class="flex items-center justify-between text-[11px] text-white/90 mb-1.5">
+                  <span id="villaStageNote">Excavation, PCC bed, footing rebar &amp; starter bars checked against IS 456.</span>
+                  <span class="hidden sm:inline text-white/60 shrink-0 ml-3">Illustrative Concept</span>
+                </div>
+                <div class="w-full h-1.5 bg-white/25 rounded-full overflow-hidden">
+                  <div id="villaProgressBar" class="h-full bg-magenta rounded-full transition-all duration-300" style="width: 25%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Slider & Stage Pills -->
+            <div class="mt-5 grid lg:grid-cols-12 gap-4 items-center">
+              <div class="lg:col-span-5">
+                <div class="flex justify-between text-[11px] font-semibold text-plum mb-1">
+                  <span>Drag to Build Your Villa</span>
+                  <span id="villaPctLabel" class="text-magenta">Stage 1 of 4</span>
+                </div>
+                <input id="villaSlider" type="range" min="0" max="3" step="1" value="0" class="w-full range-estarra cursor-pointer" />
+              </div>
+              <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-2" id="villaStageBtns">
+                <button type="button" data-stage="0" class="villa-btn active px-3 py-2 rounded-xl text-xs font-bold border border-plum bg-plum text-white transition">01 Foundation</button>
+                <button type="button" data-stage="1" class="villa-btn px-3 py-2 rounded-xl text-xs font-bold border border-plum/20 bg-cream text-plum hover:border-magenta transition">02 Structure</button>
+                <button type="button" data-stage="2" class="villa-btn px-3 py-2 rounded-xl text-xs font-bold border border-plum/20 bg-cream text-plum hover:border-magenta transition">03 Plaster</button>
+                <button type="button" data-stage="3" class="villa-btn px-3 py-2 rounded-xl text-xs font-bold border border-plum/20 bg-cream text-plum hover:border-magenta transition">04 Finished</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODE B: 360° INTERACTIVE VIEW -->
+          <div id="villa360Mode" class="hidden">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-3 text-xs">
+              <div class="inline-flex items-center gap-1.5 text-plum font-semibold">
+                <i data-lucide="move-horizontal" class="w-4 h-4 text-magenta"></i> Drag left/right to orbit · Tap numbered dots for engineering specs
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span class="text-muted mr-1">Lighting:</span>
+                <button type="button" data-light="day" class="light-btn px-3 py-1 rounded-lg border border-plum/20 bg-white text-plum font-semibold">Day</button>
+                <button type="button" data-light="golden" class="light-btn active px-3 py-1 rounded-lg border border-plum bg-plum text-white font-semibold">Golden Hour</button>
+                <button type="button" data-light="evening" class="light-btn px-3 py-1 rounded-lg border border-plum/20 bg-white text-plum font-semibold">Twilight</button>
+              </div>
+            </div>
+
+            <div class="orbit-scene w-full aspect-[16/9] rounded-2xl overflow-hidden bg-plumDark relative border border-plum/10 cursor-grab active:cursor-grabbing" id="orbitContainer">
+              <div id="orbitCard" class="orbit-card relative w-full h-full">
+                <img id="orbitImg" src="/experience-assets/villa-1.jpg" alt="Interactive 360 villa concept view" class="w-full h-full object-cover transition-all duration-500 scale-105" draggable="false" />
+                <button type="button" data-spot="balcony" class="hotspot-dot" style="top: 43%; left: 32%;" title="Glass Balcony & Waterproofing">1</button>
+                <button type="button" data-spot="louvers" class="hotspot-dot" style="top: 34%; left: 59%;" title="Exterior Louvers & Weather Shield">2</button>
+                <button type="button" data-spot="frame" class="hotspot-dot" style="top: 56%; left: 48%;" title="RCC Frame & Cover Blocks">3</button>
+                <button type="button" data-spot="drainage" class="hotspot-dot" style="top: 76%; left: 38%;" title="Plinth & Courtyard Slope">4</button>
+              </div>
+              <div class="absolute bottom-3 left-3 bg-black/70 backdrop-blur-sm text-white text-[11px] px-3 py-1.5 rounded-lg flex items-center gap-2">
+                <span id="orbitAngleLabel" class="font-bold text-magentaLight">0°</span>
+                <span class="text-white/75">| Interactive 3D-feel concept preview (ready for .glb / Lumion 360° file)</span>
+              </div>
+              <button id="orbitSpinBtn" type="button" class="absolute bottom-3 right-3 bg-white/90 hover:bg-white text-plum text-xs font-bold px-3 py-1.5 rounded-lg shadow inline-flex items-center gap-1.5">
+                <i data-lucide="rotate-cw" class="w-3.5 h-3.5 text-magenta"></i> Auto-Rotate
+              </button>
+            </div>
+            <div id="hotspotInfo" class="mt-3 p-4 rounded-xl bg-cream border border-magenta/25 text-xs sm:text-sm text-ink/90 flex flex-wrap items-center justify-between gap-3">
+              <div><strong class="text-plum">1. Glass Balcony &amp; Waterproofing:</strong> Toughened glass railings paired with proper parapet upturns, drainage slope &amp; ponding test (Section G).</div>
+              <a href="https://wa.me/917800074443?text=Hello%20ESTARRA%2C%20I%20would%20like%20a%203D%20elevation%20and%20Free%20Site%20Visit%20for%20my%20Lucknow%20plot." target="_blank" rel="noopener" class="font-bold text-magenta hover:underline shrink-0">Request Custom 3D Plan →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Knowledge Hub + Tools Banner -->
+      <div class="bg-plum text-white py-12 px-4 sm:px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-6">
+          <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/15 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-magentaLight bg-magenta/40 px-2.5 py-1 rounded-full">Original Guide</span>
+              <h2 class="font-serif text-2xl font-bold mt-3">Engineering Knowledge Hub (A–N)</h2>
+              <p class="text-white/80 text-sm mt-2 leading-relaxed">
+                From soil planning and foundation rebar to RMC cube tests, waterproofing ponding tests, and pre-handover snag audits — built directly from ESTARRA's Engineering Quality Guide and IS standards.
+              </p>
+            </div>
+            <button type="button" data-nav="hub" class="mt-5 inline-flex items-center gap-2 self-start bg-white text-plum font-semibold text-sm px-5 py-2.5 rounded-xl hover:bg-cream transition">
+              Explore All 14 Sections <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/15 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-magentaLight bg-magenta/40 px-2.5 py-1 rounded-full">Interactive Utilities</span>
+              <h2 class="font-serif text-2xl font-bold mt-3">Home Building Calculators &amp; Finder</h2>
+              <p class="text-white/80 text-sm mt-2 leading-relaxed">
+                Estimate room tile quantities, preview realistic stage-wise construction timelines for Lucknow homes, or diagnose seepage, cracks, and hollow tiles instantly with our Problem-to-Solution Finder.
+              </p>
+            </div>
+            <button type="button" data-nav="tools" class="mt-5 inline-flex items-center gap-2 self-start bg-magenta text-white font-semibold text-sm px-5 py-2.5 rounded-xl hover:bg-pink-700 transition">
+              Open Smart Tools <i data-lucide="calculator" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 12 Engineering Practices + Image -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-magenta">Nothing Gets Covered Without Inspection</span>
+            <h2 class="font-serif text-3xl font-bold text-plum mt-2">12 Core Engineering Practices</h2>
+            <p class="text-muted text-sm mt-3 leading-relaxed">
+              Every structural stage follows disciplined site checks, material verification, and documented curing logs — so strength is engineered before concrete ever sets.
+            </p>
+            <div class="mt-6 bg-white p-2 rounded-2xl border border-plum/10 shadow-sm">
+              <img src="/experience-assets/villa-5.jpg" alt="Steel reinforcement rebar spacing and cover blocks engineering inspection illustration" class="w-full h-auto rounded-xl object-cover aspect-[4/3]" />
+              <div class="px-2 pt-2 pb-1 text-[11px] text-muted">Illustrative Engineering Practice — Rebar Spacing &amp; Cover Blocks</div>
+            </div>
+          </div>
+          <div class="lg:col-span-7 grid sm:grid-cols-2 gap-3.5" id="practicesGrid"></div>
+        </div>
+      </div>
+
+      <!-- 5-Step Quality Assurance + 14-Step Process Strip -->
+      <div class="bg-white border-y border-plum/10 py-12 px-4 sm:px-6">
+        <div class="max-w-7xl mx-auto">
+          <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-magenta">Transparent Delivery</span>
+              <h2 class="font-serif text-3xl font-bold text-plum mt-1">Our 5-Step Quality Assurance</h2>
+            </div>
+            <button type="button" data-nav="hub" class="text-sm font-semibold text-magenta hover:underline inline-flex items-center gap-1">
+              View Full 14-Step Construction Process <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            <div class="p-4 rounded-xl bg-cream border border-plum/10"><div class="text-xs font-bold text-magenta">STEP 01</div><div class="font-bold text-plum mt-1">Material Inspection</div><p class="text-xs text-muted mt-1">Approved brands, grades &amp; checks before site use.</p></div>
+            <div class="p-4 rounded-xl bg-cream border border-plum/10"><div class="text-xs font-bold text-magenta">STEP 02</div><div class="font-bold text-plum mt-1">Work Monitoring</div><p class="text-xs text-muted mt-1">Supervision of workmanship, plumb &amp; alignment.</p></div>
+            <div class="p-4 rounded-xl bg-cream border border-plum/10"><div class="text-xs font-bold text-magenta">STEP 03</div><div class="font-bold text-plum mt-1">Stage Inspection</div><p class="text-xs text-muted mt-1">Checks at foundation, RCC, MEP &amp; finishing.</p></div>
+            <div class="p-4 rounded-xl bg-cream border border-plum/10"><div class="text-xs font-bold text-magenta">STEP 04</div><div class="font-bold text-plum mt-1">Testing &amp; Records</div><p class="text-xs text-muted mt-1">Concrete cube reports, curing logs &amp; photos.</p></div>
+            <div class="p-4 rounded-xl bg-cream border border-plum/10"><div class="text-xs font-bold text-magenta">STEP 05</div><div class="font-bold text-plum mt-1">Final Verification</div><p class="text-xs text-muted mt-1">Snag rectification &amp; documented handover.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Founder & Lucknow Portfolio -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14 grid lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-5 bg-white rounded-2xl p-6 border border-plum/10 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-widest text-magenta">The Founder</span>
+          <h2 class="font-serif text-2xl font-bold text-plum mt-1">Umesh Srivastava</h2>
+          <p class="text-xs font-semibold text-muted mt-0.5">Civil Engineer | Founder, ESTARRA (16+ Yrs Experience)</p>
+          <p class="text-sm text-ink/85 mt-3 leading-relaxed">
+            Site-first civil engineer who brings large-project discipline — planned stages, engineer-reviewed drawings, and documented checks — directly to independent homes and commercial buildings in Lucknow.
+          </p>
+          <div class="mt-4 p-4 rounded-xl bg-cream border border-plum/10">
+            <div class="text-xs font-bold text-plum">Prior Professional Experience (2010–2015 · Eldeco Group)</div>
+            <p class="text-[11px] text-muted mt-1">Prior career experience — <strong>not</strong> ESTARRA executed projects:</p>
+            <ul class="text-xs text-ink/80 mt-2 space-y-1 list-disc pl-4">
+              <li>Golden Crest, Baloo Adda Crossing (14-storey execution)</li>
+              <li>Eldeco Saubhagyam (Planning lead across 11 towers)</li>
+              <li>Eldeco Udyan 2 &amp; Eldeco Udyan Plaza</li>
+              <li>Shaurya Project, Bijnor Road (BOQs, tank &amp; main gate)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-white rounded-2xl p-6 border border-plum/10 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-magenta">ESTARRA Track Record (2015–Present)</span>
+            <h2 class="font-serif text-2xl font-bold text-plum mt-1">Lucknow Project Portfolio</h2>
+            <p class="text-xs text-muted mt-1">Real site photographs are attached during deployment — no AI render is presented as a completed ESTARRA project.</p>
+            <div class="grid sm:grid-cols-2 gap-3.5 mt-5">
+              <div class="p-4 rounded-xl bg-cream border border-plum/10">
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Delivered</span>
+                <div class="font-bold text-plum mt-2">Dubagga &amp; Near Buddheshwar</div>
+                <p class="text-xs text-muted mt-1">Residential construction delivered with design-to-reality tracking.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-plum/10">
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Delivered</span>
+                <div class="font-bold text-plum mt-2">Indira Nagar &amp; Aliganj</div>
+                <p class="text-xs text-muted mt-1">Residential homes with construction-stage documentation.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-cream border border-plum/10">
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Delivered</span>
+                <div class="font-bold text-plum mt-2">Gomti Nagar, Ansal API &amp; Bhalla Farm</div>
+                <p class="text-xs text-muted mt-1">Construction services delivered across prime Lucknow belts.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-magentaLight border border-magenta/20">
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-magenta text-white">Ongoing</span>
+                <div class="font-bold text-plum mt-2">Ashok Vihar, Faizullaganj</div>
+                <p class="text-xs text-muted mt-1">Modern residential elevation — currently at <strong>Plaster Stage</strong>.</p>
+              </div>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-plum/10 flex flex-wrap items-center justify-between gap-3">
+            <div class="text-xs text-muted">Want to see our live construction truth tests?</div>
+            <a href="https://www.youtube.com/@ESTARRAofficial" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-bold text-plum hover:text-magenta">
+              <i data-lucide="play-circle" class="w-4 h-4 text-magenta"></i> Watch @ESTARRAofficial on YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Before/After & 3D Render vs Site Sliders -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 pb-14">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-magenta">Visual Transparency</span>
+          <h2 class="font-serif text-3xl font-bold text-plum mt-1">Slide to Compare — Design vs. Build &amp; Transformation</h2>
+          <p class="text-xs sm:text-sm text-muted mt-1">Drag each slider left or right. Replace demo pairs with your real project photos when hosting live.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-6">
+          <!-- Slider 1: 3D Design vs Plaster Stage -->
+          <div class="bg-white rounded-2xl p-4 sm:p-5 border border-plum/10 shadow-sm">
+            <div class="flex items-center justify-between mb-3">
+              <div>
+                <h3 class="font-bold text-plum text-base">Stage Progress vs. Proposed 3D Render</h3>
+                <p class="text-[11px] text-muted">Demo preview (matches your Dubagga / Faizullaganj photo pair slot)</p>
+              </div>
+              <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-magentaLight text-magenta">Drag Slider</span>
+            </div>
+            <div class="ba-container aspect-[16/10] bg-plumDark" data-ba="1">
+              <img src="/experience-assets/villa-1.jpg" alt="Proposed 3D Villa Render Concept" class="ba-after" draggable="false" />
+              <div class="ba-before-wrap" id="baBefore1">
+                <img id="baBeforeImg1" src="/experience-assets/villa-4.jpg" alt="Plaster stage construction view" draggable="false" />
+              </div>
+              <div class="ba-handle" id="baHandle1">↔</div>
+              <span class="absolute top-3 left-3 bg-black/65 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">Site Stage (Plaster)</span>
+              <span class="absolute top-3 right-3 bg-plum/85 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">Proposed 3D Design</span>
+              <input type="range" min="0" max="100" value="50" data-ba-input="1" aria-label="Compare site stage and 3D render" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20" />
+            </div>
+          </div>
+
+          <!-- Slider 2: Before vs After Renovation -->
+          <div class="bg-white rounded-2xl p-4 sm:p-5 border border-plum/10 shadow-sm">
+            <div class="flex items-center justify-between mb-3">
+              <div>
+                <h3 class="font-bold text-plum text-base">Before vs. After Remodeling Concept</h3>
+                <p class="text-[11px] text-muted">Raw structure transformed into finished sunlit living space</p>
+              </div>
+              <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-magentaLight text-magenta">Drag Slider</span>
+            </div>
+            <div class="ba-container aspect-[16/10] bg-plumDark" data-ba="2">
+              <img src="/experience-assets/villa-6.jpg" alt="Finished luxury remodeled interior" class="ba-after" draggable="false" />
+              <div class="ba-before-wrap" id="baBefore2">
+                <img id="baBeforeImg2" src="/experience-assets/villa-3.jpg" alt="Raw grey structure before finishing" draggable="false" />
+              </div>
+              <div class="ba-handle" id="baHandle2">↔</div>
+              <span class="absolute top-3 left-3 bg-black/65 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">Before (Structure)</span>
+              <span class="absolute top-3 right-3 bg-plum/85 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">After (Finished)</span>
+              <input type="range" min="0" max="100" value="50" data-ba-input="2" aria-label="Compare before structure and after renovation" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Link to Live Tracker -->
+        <div class="mt-6 bg-plum text-white rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-magentaLight">New Client Experience</div>
+            <div class="font-serif text-xl sm:text-2xl font-bold mt-0.5">Live Construction Stage Tracker (Demo Portal)</div>
+            <p class="text-xs text-white/75 mt-1">Let homeowners enter their Plot ID to check stage progress, curing logs, cube tests &amp; weekly photos anytime.</p>
+          </div>
+          <button type="button" data-nav="tracker" class="self-start sm:self-center shrink-0 bg-magenta hover:bg-pink-700 text-white text-xs sm:text-sm font-bold px-5 py-3 rounded-xl transition inline-flex items-center gap-2">
+            <i data-lucide="activity" class="w-4 h-4"></i> Try Live Tracker Demo
+          </button>
+        </div>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 pb-14">
+        <div class="text-center mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-magenta">Clear Answers</span>
+          <h2 class="font-serif text-3xl font-bold text-plum mt-1">Frequently Asked Questions</h2>
+        </div>
+        <div class="space-y-3" id="faqContainer"></div>
+      </div>
+
+      <!-- 4 Smart Construction Package Cards (Indicative Starting Rates) -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 pb-14">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-magenta">Transparent Starting Packages</span>
+          <h2 class="font-serif text-3xl font-bold text-plum mt-1">Four Packages. One Engineering Standard.</h2>
+          <p class="text-xs sm:text-sm text-muted mt-1">What changes is the finishing level — structural quality remains ESTARRA standard across every package.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-white rounded-2xl p-5 border border-plum/10 shadow-sm flex flex-col justify-between">
+            <div>
+              <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-plum/10 text-plum">Structure Only</span>
+              <h3 class="font-bold text-plum text-lg mt-2">Ultra Frame</h3>
+              <div class="text-2xl font-extrabold text-magenta mt-1">₹1,099 <span class="text-xs font-medium text-muted">/ sq ft</span></div>
+              <ul class="text-xs text-ink/85 mt-3 space-y-1.5 list-disc pl-4">
+                <li>Concrete per ESTARRA structural design</li>
+                <li>Gallant Fe-550 TMT reinforcement steel</li>
+                <li>Brickwork &amp; exterior/interior plaster</li>
+                <li>Finishing quoted separately</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/917800074443?text=Hello%20ESTARRA%2C%20please%20share%20the%20full%20specification%20sheet%20for%20Ultra%20Frame%20(Rs.1099%2Fsqft)." target="_blank" rel="noopener" class="mt-5 w-full inline-flex justify-center items-center gap-1.5 bg-cream hover:bg-magentaLight border border-plum/15 text-plum text-xs font-bold py-2.5 rounded-xl transition">Get Full Specs on WhatsApp</a>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border border-plum/10 shadow-sm flex flex-col justify-between">
+            <div>
+              <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-magentaLight text-magenta">Complete Essential</span>
+              <h3 class="font-bold text-plum text-lg mt-2">Smart Home</h3>
+              <div class="text-2xl font-extrabold text-magenta mt-1">₹1,699 <span class="text-xs font-medium text-muted">/ sq ft</span></div>
+              <ul class="text-xs text-ink/85 mt-3 space-y-1.5 list-disc pl-4">
+                <li>Complete civil + finishing works</li>
+                <li>Vitrified tiles up to ₹60/sq ft</li>
+                <li>POP ceilings; gypsum in drawing room</li>
+                <li>SS railing &amp; pest control included</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/917800074443?text=Hello%20ESTARRA%2C%20please%20share%20the%20full%20specification%20sheet%20for%20Smart%20Home%20(Rs.1699%2Fsqft)." target="_blank" rel="noopener" class="mt-5 w-full inline-flex justify-center items-center gap-1.5 bg-cream hover:bg-magentaLight border border-plum/15 text-plum text-xs font-bold py-2.5 rounded-xl transition">Get Full Specs on WhatsApp</a>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border-2 border-magenta shadow-md flex flex-col justify-between relative">
+            <span class="absolute -top-2.5 right-4 bg-magenta text-white text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-full">Popular</span>
+            <div>
+              <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-magentaLight text-magenta">Enhanced Specs</span>
+              <h3 class="font-bold text-plum text-lg mt-2">Elite Home</h3>
+              <div class="text-2xl font-extrabold text-magenta mt-1">₹1,899 <span class="text-xs font-medium text-muted">/ sq ft</span></div>
+              <ul class="text-xs text-ink/85 mt-3 space-y-1.5 list-disc pl-4">
+                <li>Vitrified tiles up to ₹75/sq ft</li>
+                <li>Jaquar / Cera / Johnson fittings</li>
+                <li>Dedicated agency waterproofing</li>
+                <li>Pest control &amp; upgraded switches</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/917800074443?text=Hello%20ESTARRA%2C%20please%20share%20the%20full%20specification%20sheet%20for%20Elite%20Home%20(Rs.1899%2Fsqft)." target="_blank" rel="noopener" class="mt-5 w-full inline-flex justify-center items-center gap-1.5 bg-plum hover:bg-plumDark text-white text-xs font-bold py-2.5 rounded-xl transition">Get Full Specs on WhatsApp</a>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border border-plum/10 shadow-sm flex flex-col justify-between">
+            <div>
+              <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-plum/10 text-plum">Premium Living</span>
+              <h3 class="font-bold text-plum text-lg mt-2">Royale Home</h3>
+              <div class="text-2xl font-extrabold text-magenta mt-1">₹2,199 <span class="text-xs font-medium text-muted">/ sq ft</span></div>
+              <ul class="text-xs text-ink/85 mt-3 space-y-1.5 list-disc pl-4">
+                <li>Modular kitchen (GF) + 1 wardrobe/bedroom</li>
+                <li>Glass railing &amp; tiles up to ₹80/sq ft</li>
+                <li>Middle-range Jaquar / Cera / Johnson</li>
+                <li>Agency waterproofing &amp; pest control</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/917800074443?text=Hello%20ESTARRA%2C%20please%20share%20the%20full%20specification%20sheet%20for%20Royale%20Home%20(Rs.2199%2Fsqft)." target="_blank" rel="noopener" class="mt-5 w-full inline-flex justify-center items-center gap-1.5 bg-cream hover:bg-magentaLight border border-plum/15 text-plum text-xs font-bold py-2.5 rounded-xl transition">Get Full Specs on WhatsApp</a>
+          </div>
+        </div>
+        <p class="text-[11px] text-center text-muted mt-4 max-w-3xl mx-auto">
+          Indicative starting rates per sq ft of built-up area based on ESTARRA designs. Architectural &amp; structural design: <strong>₹35/sq ft</strong> (one-time). GST as applicable. Final rate confirmed on approved drawings via written quotation.
+        </p>
+      </div>
+
+      <!-- 2-Step Plot Quiz (Smart Lead Filter) -->
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 pb-14">
+        <div class="bg-gradient-to-br from-plum to-plumDark text-white rounded-3xl p-6 sm:p-8 shadow-xl">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-magentaLight">Quick 2-Step Plot Quiz</span>
+            <span id="quizStepBadge" class="text-[11px] bg-white/15 px-3 py-1 rounded-full font-semibold">Step 1 of 2</span>
+          </div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold">Get a Tailored Lucknow Construction Plan</h2>
+
+          <div id="quizStep1" class="mt-5">
+            <p class="text-sm text-white/85 mb-3">1. Where is your plot located in Lucknow?</p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" id="quizLocBtns">
+              <button type="button" data-loc="Gomti Nagar / Indira Nagar" class="quiz-loc px-3 py-2.5 rounded-xl bg-white/10 hover:bg-magenta border border-white/20 text-xs font-semibold transition">Gomti / Indira Nagar</button>
+              <button type="button" data-loc="Aliganj / Jankipuram" class="quiz-loc px-3 py-2.5 rounded-xl bg-white/10 hover:bg-magenta border border-white/20 text-xs font-semibold transition">Aliganj / Jankipuram</button>
+              <button type="button" data-loc="Dubagga / Hardoi Rd" class="quiz-loc px-3 py-2.5 rounded-xl bg-white/10 hover:bg-magenta border border-white/20 text-xs font-semibold transition">Dubagga / Hardoi Rd</button>
+              <button type="button" data-loc="Ansal API / Shaheed Path" class="quiz-loc px-3 py-2.5 rounded-xl bg-white/10 hover:bg-magenta border border-white/20 text-xs font-semibold transition">Ansal / Shaheed Path</button>
+            </div>
+          </div>
+
+          <div id="quizStep2" class="hidden mt-5">
+            <p class="text-sm text-white/85 mb-3">2. How many floors are you planning to build?</p>
+            <div class="grid sm:grid-cols-3 gap-2.5" id="quizFloorBtns">
+              <button type="button" data-floor="Ground + 1 (2 Floors)" class="quiz-floor px-4 py-3 rounded-xl bg-white/10 hover:bg-magenta border border-white/20 text-xs font-semibold transition">G+1 (2 Floors)</button>
+              <button type="button" data-floor="Ground + 2 (3 Floors)" class="quiz-floor px-4 py-3 rounded-xl bg-white/10 hover:bg-magenta border border-white/20 text-xs font-semibold transition">G+2 (3 Floors)</button>
+              <button type="button" data-floor="Commercial / Villa" class="quiz-floor px-4 py-3 rounded-xl bg-white/10 hover:bg-magenta border border-white/20 text-xs font-semibold transition">Commercial / Villa</button>
+            </div>
+            <button id="quizBackBtn" type="button" class="mt-3 text-xs text-white/70 hover:text-white underline">← Change location</button>
+          </div>
+
+          <div id="quizResult" class="hidden mt-5 bg-white/10 rounded-2xl p-5 border border-white/20 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <div class="text-xs font-bold text-magentaLight uppercase">Your Custom Match Ready</div>
+              <div id="quizResultText" class="text-sm font-semibold mt-1"></div>
+            </div>
+            <div class="flex flex-wrap gap-2 shrink-0">
+              <a id="quizWaLink" href="#" target="_blank" rel="noopener" class="bg-magenta hover:bg-pink-700 text-white text-xs font-bold px-5 py-2.5 rounded-xl transition">Send on WhatsApp</a>
+              <button id="quizResetBtn" type="button" class="bg-white/15 hover:bg-white/25 text-white text-xs font-semibold px-3 py-2.5 rounded-xl transition">Restart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lead Capture Section -->
+      <div id="home-lead-form" class="bg-plum/5 border-t border-plum/10 py-14 px-4 sm:px-6">
+        <div class="max-w-3xl mx-auto bg-white rounded-2xl p-6 sm:p-8 shadow-md border border-plum/10">
+          <div class="text-center mb-6">
+            <span class="text-xs font-bold uppercase tracking-widest text-magenta">Start With Clarity</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-plum mt-1">Book Your Free Site Visit in Lucknow</h2>
+            <p class="text-sm text-muted mt-1">Share your plot details — we visit your site and prepare a transparent written quotation.</p>
+          </div>
+          <form class="lead-form grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-plum mb-1">Full Name *</label>
+              <input type="text" name="name" required placeholder="e.g., Rahul Verma" class="w-full px-3.5 py-2.5 rounded-xl border border-plum/20 text-sm focus:outline-none focus:border-magenta" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-plum mb-1">Phone / WhatsApp Number *</label>
+              <input type="tel" name="phone" required placeholder="10-digit mobile number" class="w-full px-3.5 py-2.5 rounded-xl border border-plum/20 text-sm focus:outline-none focus:border-magenta" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-plum mb-1">Plot Location (Lucknow) *</label>
+              <input type="text" name="location" required placeholder="e.g., Gomti Nagar, Dubagga, Aliganj" class="w-full px-3.5 py-2.5 rounded-xl border border-plum/20 text-sm focus:outline-none focus:border-magenta" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-plum mb-1">Requirement</label>
+              <select name="service" class="w-full px-3.5 py-2.5 rounded-xl border border-plum/20 text-sm bg-white focus:outline-none focus:border-magenta">
+                <option>Turnkey Home Construction</option>
+                <option>Luxury Villa / Bungalow</option>
+                <option>Residential Construction</option>
+                <option>Commercial Construction</option>
+                <option>Architecture &amp; Planning</option>
+                <option>Interior Design &amp; Execution</option>
+                <option>Renovation &amp; Remodeling</option>
+                <option>Project Management &amp; Consulting</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2 flex flex-col sm:flex-row items-center gap-3 pt-2">
+              <button type="submit" class="w-full sm:w-auto inline-flex justify-center items-center gap-2 bg-plum hover:bg-plumDark text-white font-semibold px-7 py-3 rounded-xl transition">
+                <i data-lucide="send" class="w-4 h-4 text-magenta"></i> Submit &amp; Open WhatsApp
+              </button>
+              <span class="text-xs text-muted">Direct response from ESTARRA team at <strong>+91 78000 74443</strong></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: KNOWLEDGE HUB (A-N) ==================== -->
+    <section id="view-hub" class="view-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+        <div class="max-w-3xl">
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-magenta">
+            <i data-lucide="book-open" class="w-3.5 h-3.5"></i> 100% Original ESTARRA Guide
+          </span>
+          <h1 class="font-serif text-3xl sm:text-4xl font-bold text-plum mt-2">Engineering Knowledge Hub (Sections A–N)</h1>
+          <p class="text-sm sm:text-base text-muted mt-2 leading-relaxed">
+            Built directly from ESTARRA's Company Profile Engineering Quality Guide and linked to our <strong>100 Days, 100 Construction Truths</strong> series — helping Lucknow homeowners verify every stage before it gets covered.
+          </p>
+        </div>
+
+        <!-- Search & Filter Bar -->
+        <div class="mt-6 flex flex-col md:flex-row gap-3 md:items-center md:justify-between bg-white p-4 rounded-2xl border border-plum/10 shadow-sm">
+          <div class="relative flex-1 max-w-md">
+            <i data-lucide="search" class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="hubSearch" type="text" placeholder="Search topic (e.g., curing, waterproofing, rebar, tile)..." class="w-full pl-10 pr-4 py-2 rounded-xl border border-plum/15 text-sm focus:outline-none focus:border-magenta" />
+          </div>
+          <div class="flex flex-wrap gap-2" id="hubFilters">
+            <button type="button" data-filter="all" class="chip-btn active px-3.5 py-1.5 rounded-full border border-plum/20 text-xs font-semibold text-plum transition">All (16)</button>
+            <button type="button" data-filter="planning" class="chip-btn px-3.5 py-1.5 rounded-full border border-plum/20 text-xs font-semibold text-plum transition">Planning</button>
+            <button type="button" data-filter="structure" class="chip-btn px-3.5 py-1.5 rounded-full border border-plum/20 text-xs font-semibold text-plum transition">Structure</button>
+            <button type="button" data-filter="protection" class="chip-btn px-3.5 py-1.5 rounded-full border border-plum/20 text-xs font-semibold text-plum transition">Protection &amp; MEP</button>
+            <button type="button" data-filter="finishing" class="chip-btn px-3.5 py-1.5 rounded-full border border-plum/20 text-xs font-semibold text-plum transition">Finishing &amp; Handover</button>
+          </div>
+        </div>
+
+        <!-- A-N Cards Grid -->
+        <div id="hubGrid" class="grid md:grid-cols-2 gap-5 mt-6"></div>
+
+        <!-- Key IS Codes Strip -->
+        <div class="mt-10 bg-plum text-white rounded-2xl p-6 sm:p-8">
+          <h2 class="font-serif text-2xl font-bold">Key IS Standards &amp; References</h2>
+          <p class="text-white/75 text-sm mt-1">IS-code based site supervision applied across every ESTARRA stage.</p>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-5 text-xs">
+            <div class="bg-white/10 rounded-xl p-3.5 border border-white/15"><strong class="text-magentaLight block">IS 456</strong>Plain &amp; Reinforced Concrete</div>
+            <div class="bg-white/10 rounded-xl p-3.5 border border-white/15"><strong class="text-magentaLight block">IS 10262</strong>Concrete Mix Proportioning</div>
+            <div class="bg-white/10 rounded-xl p-3.5 border border-white/15"><strong class="text-magentaLight block">IS 1786</strong>High Strength Reinforcement Bars</div>
+            <div class="bg-white/10 rounded-xl p-3.5 border border-white/15"><strong class="text-magentaLight block">IS 383</strong>Aggregates for Concrete</div>
+            <div class="bg-white/10 rounded-xl p-3.5 border border-white/15"><strong class="text-magentaLight block">IS 1905</strong>Masonry Construction</div>
+            <div class="bg-white/10 rounded-xl p-3.5 border border-white/15"><strong class="text-magentaLight block">IS 13920</strong>Earthquake Resistant Detailing</div>
+            <div class="bg-white/10 rounded-xl p-3.5 border border-white/15"><strong class="text-magentaLight block">IS 2645</strong>Integral Waterproofing Compounds</div>
+            <div class="bg-magenta/40 rounded-xl p-3.5 border border-magenta/60 flex items-center justify-between">
+              <span><strong>Need Site Audit?</strong></span>
+              <a href="https://wa.me/917800074443?text=Hello%20ESTARRA%2C%20I%20need%20a%20Free%20Site%20Visit%20and%20quality%20guidance%20in%20Lucknow." target="_blank" rel="noopener" class="underline font-semibold">Ask Us</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 14-Step Construction Process -->
+        <div class="mt-10 bg-white rounded-2xl p-6 sm:p-8 border border-plum/10 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-widest text-magenta">Plot to Possession</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-plum mt-1">ESTARRA's 14-Step Construction Process</h2>
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 mt-6 text-sm">
+            <div class="p-4 rounded-xl bg-cream border border-plum/10">
+              <div class="text-xs font-bold text-magenta mb-2">01 · PLANNING &amp; DESIGN</div>
+              <ol class="space-y-1.5 text-xs text-ink/85 list-decimal pl-4">
+                <li>Consultation &amp; Requirement Brief</li>
+                <li>Site Visit &amp; Technical Assessment</li>
+                <li>Architectural Planning &amp; Design</li>
+                <li>Structural &amp; MEP Design Coordination</li>
+              </ol>
+            </div>
+            <div class="p-4 rounded-xl bg-cream border border-plum/10">
+              <div class="text-xs font-bold text-magenta mb-2">02 · COMMERCIAL &amp; PREP</div>
+              <ol start="5" class="space-y-1.5 text-xs text-ink/85 list-decimal pl-4">
+                <li>BOQ, Cost Estimate &amp; Proposal</li>
+                <li>Contract &amp; Project Scheduling</li>
+                <li>Material Planning &amp; Site Mobilization</li>
+              </ol>
+            </div>
+            <div class="p-4 rounded-xl bg-cream border border-plum/10">
+              <div class="text-xs font-bold text-magenta mb-2">03 · CONSTRUCTION &amp; EXECUTION</div>
+              <ol start="8" class="space-y-1.5 text-xs text-ink/85 list-decimal pl-4">
+                <li>Foundation &amp; RCC Structural Execution</li>
+                <li>Brickwork &amp; Masonry Execution</li>
+                <li>Concealed MEP Installation</li>
+                <li>Plastering &amp; Waterproofing</li>
+                <li>Flooring, Painting &amp; Final Finishing</li>
+              </ol>
+            </div>
+            <div class="p-4 rounded-xl bg-cream border border-plum/10">
+              <div class="text-xs font-bold text-magenta mb-2">04 · QUALITY &amp; HANDOVER</div>
+              <ol start="13" class="space-y-1.5 text-xs text-ink/85 list-decimal pl-4">
+                <li>Quality Inspection &amp; Snag Rectification</li>
+                <li>Final Handover &amp; Client Walkthrough</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: SMART TOOLS ==================== -->
+    <section id="view-tools" class="view-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-magenta">Interactive Home-Builder Utilities</span>
+        <h1 class="font-serif text-3xl sm:text-4xl font-bold text-plum mt-1">Planning Tools &amp; Problem Finder</h1>
+        <p class="text-sm sm:text-base text-muted mt-2 max-w-2xl">
+          Practical planning tools designed specifically for Lucknow plot owners — without home-loan/EMI clutter or unverified flat pricing.
+        </p>
+
+        <div class="grid lg:grid-cols-2 gap-6 mt-8">
+          <!-- Tool 1: Tile Quantity Estimator -->
+          <div class="bg-white rounded-2xl p-6 border border-plum/10 shadow-sm">
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-magentaLight flex items-center justify-center text-magenta">
+                <i data-lucide="grid-3x3" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h2 class="font-bold text-plum text-lg leading-tight">Room Tile Quantity Estimator</h2>
+                <p class="text-xs text-muted">Instant tile count with cutting wastage buffer</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3.5 text-sm">
+              <div>
+                <label class="block text-xs font-semibold text-plum mb-1">Room Length (ft)</label>
+                <input id="tileLen" type="number" min="2" max="200" step="0.5" value="14" class="w-full px-3 py-2 rounded-xl border border-plum/20 focus:outline-none focus:border-magenta" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-plum mb-1">Room Width (ft)</label>
+                <input id="tileWid" type="number" min="2" max="200" step="0.5" value="12" class="w-full px-3 py-2 rounded-xl border border-plum/20 focus:outline-none focus:border-magenta" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-plum mb-1">Tile Size</label>
+                <select id="tileSize" class="w-full px-3 py-2 rounded-xl border border-plum/20 bg-white focus:outline-none focus:border-magenta">
+                  <option value="3.875">600×600 mm (~2×2 ft)</option>
+                  <option value="7.75" selected>600×1200 mm (~2×4 ft)</option>
+                  <option value="1.0">300×300 mm (~1×1 ft)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-plum mb-1">Wastage Allowance</label>
+                <select id="tileWaste" class="w-full px-3 py-2 rounded-xl border border-plum/20 bg-white focus:outline-none focus:border-magenta">
+                  <option value="10" selected>10% (Standard)</option>
+                  <option value="12">12% (Diagonal / Cuts)</option>
+                  <option value="15">15% (Complex Pattern)</option>
+                </select>
+              </div>
+            </div>
+            <div class="mt-5 p-4 rounded-xl bg-cream border border-plum/10 grid grid-cols-3 gap-3 text-center">
+              <div>
+                <div class="text-[11px] text-muted">Net Area</div>
+                <div id="tileNetOut" class="text-lg font-extrabold text-plum">168 sq ft</div>
+              </div>
+              <div>
+                <div class="text-[11px] text-muted">Total w/ Wastage</div>
+                <div id="tileTotalOut" class="text-lg font-extrabold text-plum">184.8 sq ft</div>
+              </div>
+              <div>
+                <div class="text-[11px] text-muted">Est. Tiles</div>
+                <div id="tileCountOut" class="text-lg font-extrabold text-magenta">24 tiles</div>
+              </div>
+            </div>
+            <p class="text-[11px] text-muted mt-3">Note: Indicative planning estimate only; final quantities are verified from room layout drawings. Pair with Section K (Tile Adhesive &amp; Grout).</p>
+          </div>
+
+          <!-- Tool 2: Stage-Wise Timeline Estimator -->
+          <div class="bg-white rounded-2xl p-6 border border-plum/10 shadow-sm">
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-magentaLight flex items-center justify-center text-magenta">
+                <i data-lucide="calendar-range" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h2 class="font-bold text-plum text-lg leading-tight">Construction Timeline Estimator</h2>
+                <p class="text-xs text-muted">Based on ESTARRA Company Profile standard schedules</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3.5 text-sm">
+              <div>
+                <label class="block text-xs font-semibold text-plum mb-1">Scope / Finishing Level</label>
+                <select id="timeScope" class="w-full px-3 py-2 rounded-xl border border-plum/20 bg-white focus:outline-none focus:border-magenta">
+                  <option value="essential" selected>Structure / Essential Home</option>
+                  <option value="premium">Enhanced / Premium Finishing</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-plum mb-1">Number of Floors</label>
+                <select id="timeFloors" class="w-full px-3 py-2 rounded-xl border border-plum/20 bg-white focus:outline-none focus:border-magenta">
+                  <option value="2" selected>2 Floors (Standard)</option>
+                  <option value="3">3 Floors (Approx.)</option>
+                </select>
+              </div>
+            </div>
+            <div id="timelineOutput" class="mt-5 space-y-2.5"></div>
+            <div class="mt-4 flex items-center justify-between pt-3 border-t border-plum/10">
+              <span class="text-xs text-muted">Exact schedule confirmed in your signed agreement.</span>
+              <a href="https://wa.me/917800074443?text=Hello%20ESTARRA%2C%20I%20want%20a%20custom%20construction%20timeline%20and%20quotation%20for%20my%20Lucknow%20plot." target="_blank" rel="noopener" class="text-xs font-bold text-magenta hover:underline">Get Custom Plan →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 3: Problem-to-Solution Finder -->
+        <div class="mt-8 bg-white rounded-2xl p-6 sm:p-8 border border-plum/10 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-magenta">Ask a Civil Engineer</span>
+              <h2 class="font-serif text-2xl font-bold text-plum mt-0.5">Home Construction Problem-to-Solution Finder</h2>
+              <p class="text-xs text-muted mt-1">Select a common issue below to see the exact engineering check &amp; preventive solution.</p>
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3" id="problemButtons"></div>
+          <div id="problemDetail" class="mt-6 p-5 sm:p-6 rounded-2xl bg-cream border border-magenta/25"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: SERVICES & LUCKNOW AREAS ==================== -->
+    <section id="view-services" class="view-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-magenta">One Accountable Team</span>
+        <h1 class="font-serif text-3xl sm:text-4xl font-bold text-plum mt-1">8 Official Services in Lucknow</h1>
+        <p class="text-sm sm:text-base text-muted mt-2 max-w-2xl">
+          Engineered residential, commercial, and interior delivery strictly serving Lucknow and nearby areas — with a single point of responsibility.
+        </p>
+
+        <div id="servicesGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-8"></div>
+
+        <!-- 6 High-Trust Engineering Audit & Advisory Services -->
+        <div class="mt-12 bg-white rounded-3xl p-6 sm:p-8 border border-plum/10 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-widest text-magenta">Problem-Solving Add-Ons</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-plum mt-1">6 Engineering Audit &amp; Trust Services</h2>
+          <p class="text-xs sm:text-sm text-muted mt-1 max-w-2xl">Designed around the real risks Lucknow homeowners face before buying a plot, hiring a contractor, or taking possession.</p>
+          <div id="auditsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-6"></div>
+        </div>
+
+        <!-- Lucknow Micro-Markets -->
+        <div class="mt-12 bg-white rounded-2xl p-6 sm:p-8 border border-plum/10 shadow-sm">
+          <div class="flex flex-wrap items-end justify-between gap-4 mb-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-magenta">Hyper-Local Coverage</span>
+              <h2 class="font-serif text-2xl font-bold text-plum mt-1">Areas We Serve Across Lucknow</h2>
+              <p class="text-xs text-muted mt-1">Serving Lucknow &amp; nearby corridors only — local site visits, easy coordination, and regular updates.</p>
+            </div>
+            <a href="https://wa.me/917800074443?text=Hello%20ESTARRA%2C%20please%20confirm%20if%20you%20serve%20my%20plot%20location%20in%20Lucknow." target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-bold text-magenta hover:underline">
+              Confirm Your Plot Location <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+          <div id="areasCloud" class="flex flex-wrap gap-2.5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: CONTACT ==================== -->
+    <section id="view-contact" class="view-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 space-y-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-magenta">Get In Touch</span>
+            <h1 class="font-serif text-3xl sm:text-4xl font-bold text-plum">Let's Plan Your Home With Confidence.</h1>
+            <p class="text-sm text-muted leading-relaxed">
+              Share your plot size, location in Lucknow, and requirements on WhatsApp or call us directly to schedule your Free Site Visit.
+            </p>
+            <div class="bg-white rounded-2xl p-6 border border-plum/10 shadow-sm space-y-4 text-sm">
+              <div class="flex items-start gap-3">
+                <i data-lucide="phone-call" class="w-5 h-5 text-magenta shrink-0 mt-0.5"></i>
+                <div>
+                  <div class="text-xs text-muted">Only Official Call / WhatsApp</div>
+                  <a href="tel:+917800074443" class="font-bold text-plum text-base hover:text-magenta">+91 78000 74443</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <i data-lucide="mail" class="w-5 h-5 text-magenta shrink-0 mt-0.5"></i>
+                <div>
+                  <div class="text-xs text-muted">Email</div>
+                  <a href="mailto:info@estarra.in" class="font-semibold text-plum hover:text-magenta">info@estarra.in</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <i data-lucide="map-pin" class="w-5 h-5 text-magenta shrink-0 mt-0.5"></i>
+                <div>
+                  <div class="text-xs text-muted">Office Address</div>
+                  <div class="font-semibold text-plum">Plot No. 115, Banshi Vihar, Azad Nagar, Lucknow – 226003</div>
+                  <a href="https://maps.google.com/?q=Plot+No.+115+Banshi+Vihar+Azad+Nagar+Lucknow+226003" target="_blank" rel="noopener" class="text-xs font-bold text-magenta hover:underline inline-flex items-center gap-1 mt-1">
+                    Open in Google Maps <i data-lucide="external-link" class="w-3 h-3"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <i data-lucide="clock" class="w-5 h-5 text-magenta shrink-0 mt-0.5"></i>
+                <div>
+                  <div class="text-xs text-muted">Working Hours</div>
+                  <div class="font-semibold text-plum">Monday–Sunday · 9 AM – 7 PM</div>
+                </div>
+              </div>
+              <div class="pt-3 border-t border-plum/10 flex flex-wrap gap-3 text-xs font-semibold">
+                <a href="https://www.instagram.com/estarra.in" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-cream text-plum hover:bg-magentaLight">Instagram: estarra.in</a>
+                <a href="https://www.facebook.com/Estarra" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-cream text-plum hover:bg-magentaLight">Facebook</a>
+                <a href="https://www.youtube.com/@ESTARRAofficial" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-cream text-plum hover:bg-magentaLight">YouTube: @ESTARRAofficial</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 border border-plum/10 shadow-sm">
+            <h2 class="font-serif text-2xl font-bold text-plum mb-1">Request a Free Site Visit</h2>
+            <p class="text-xs text-muted mb-5">4 quick fields — takes under 30 seconds.</p>
+            <form class="lead-form grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-plum mb-1">Full Name *</label>
+                <input type="text" name="name" required placeholder="Your name" class="w-full px-3.5 py-2.5 rounded-xl border border-plum/20 text-sm focus:outline-none focus:border-magenta" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-plum mb-1">Phone / WhatsApp *</label>
+                <input type="tel" name="phone" required placeholder="10-digit mobile number" class="w-full px-3.5 py-2.5 rounded-xl border border-plum/20 text-sm focus:outline-none focus:border-magenta" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-plum mb-1">Plot Location (Lucknow) *</label>
+                <input type="text" name="location" required placeholder="e.g., Indira Nagar, Faizullaganj" class="w-full px-3.5 py-2.5 rounded-xl border border-plum/20 text-sm focus:outline-none focus:border-magenta" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-plum mb-1">Service Needed</label>
+                <select name="service" class="w-full px-3.5 py-2.5 rounded-xl border border-plum/20 text-sm bg-white focus:outline-none focus:border-magenta">
+                  <option>Turnkey Home Construction</option>
+                  <option>Luxury Villa / Bungalow</option>
+                  <option>Residential Construction</option>
+                  <option>Commercial Construction</option>
+                  <option>Architecture &amp; Planning</option>
+                  <option>Interior Design &amp; Execution</option>
+                  <option>Renovation &amp; Remodeling</option>
+                  <option>Project Management &amp; Consulting</option>
+                </select>
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-xs font-semibold text-plum mb-1">Plot Size / Brief (Optional)</label>
+                <textarea name="notes" rows="3" placeholder="e.g., 1200 sq ft east-facing plot, planning G+1 home..." class="w-full px-3.5 py-2.5 rounded-xl border border-plum/20 text-sm focus:outline-none focus:border-magenta"></textarea>
+              </div>
+              <div class="sm:col-span-2">
+                <button type="submit" class="w-full sm:w-auto inline-flex justify-center items-center gap-2 bg-plum hover:bg-plumDark text-white font-semibold px-7 py-3 rounded-xl transition">
+                  <i data-lucide="message-circle" class="w-4 h-4 text-magenta"></i> Send Request on WhatsApp
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 6: CLIENT TRACKER (DEMO PORTAL) ==================== -->
+    <section id="view-tracker" class="view-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-6">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-magenta">
+              <i data-lucide="activity" class="w-3.5 h-3.5"></i> ESTARRA Client Portal · Interactive Demo
+            </span>
+            <h1 class="font-serif text-3xl sm:text-4xl font-bold text-plum mt-1">Live Construction Stage Tracker</h1>
+            <p class="text-xs sm:text-sm text-muted mt-1 max-w-2xl">
+              Try a sample Plot ID below to preview how your Lucknow homeowners can track stage status, curing logs, test reports, and site photos online. <em>(Demo data shown — live version connects to your private database/Sheet.)</em>
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-plot="EST-FV-104" class="plot-chip px-3.5 py-2 rounded-xl border border-plum bg-plum text-white text-xs font-bold transition">Demo: Ashok Vihar (Plaster)</button>
+            <button type="button" data-plot="EST-DB-092" class="plot-chip px-3.5 py-2 rounded-xl border border-plum/20 bg-white text-plum text-xs font-bold hover:border-magenta transition">Demo: Dubagga (Delivered)</button>
+          </div>
+        </div>
+
+        <!-- Search by Plot ID -->
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-plum/10 shadow-sm flex flex-col sm:flex-row gap-3 mb-6">
+          <div class="relative flex-1">
+            <i data-lucide="hash" class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="plotIdInput" type="text" value="EST-FV-104" placeholder="Enter Plot ID (e.g., EST-FV-104 or EST-DB-092)" class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-plum/20 text-sm font-semibold text-plum focus:outline-none focus:border-magenta uppercase" />
+          </div>
+          <button id="plotLookupBtn" type="button" class="px-6 py-2.5 rounded-xl bg-plum hover:bg-plumDark text-white text-sm font-bold transition inline-flex items-center justify-center gap-2">
+            <i data-lucide="search" class="w-4 h-4 text-magenta"></i> Track Project Status
+          </button>
+        </div>
+
+        <!-- Tracker Dashboard Output -->
+        <div id="trackerDashboard"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-plumDark text-white/80 text-xs mt-auto py-8 px-4 sm:px-6 border-t border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <span class="font-extrabold tracking-[0.14em] text-white text-sm">ESTARRA</span>
+        <span class="mx-2 text-white/30">·</span>
+        <span class="text-magentaLight">Shine higher</span>
+        <span class="block sm:inline sm:ml-2 text-white/60">Plot No. 115, Banshi Vihar, Azad Nagar, Lucknow – 226003</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+917800074443" class="hover:text-white">+91 78000 74443</a>
+        <a href="mailto:info@estarra.in" class="hover:text-white">info@estarra.in</a>
+        <span class="text-white/50">© 2026 ESTARRA</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button (bottom-left so bottom-right stays clear for Talk to Agent) -->
+  <a href="https://wa.me/917800074443?text=Hello%20ESTARRA%2C%20mujhe%20Lucknow%20mein%20ghar%20construction%20ke%20liye%20baat%20karni%20hai." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-6 left-5 z-50 flex items-center gap-2 bg-[#25D366] hover:bg-[#1FB858] text-white font-semibold text-sm px-4 py-3 rounded-full shadow-xl transition">
+    <i data-lucide="message-circle" class="w-5 h-5"></i>
+    <span class="hidden sm:inline">WhatsApp Us</span>
+  </a>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-24 left-5 z-50 max-w-sm bg-plum text-white text-xs sm:text-sm px-4 py-3 rounded-xl shadow-2xl border border-magenta/40 toast-enter"></div>
+</div>

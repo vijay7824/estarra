@@ -6,6 +6,8 @@ const config: Config = {
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./content/**/*.html",
+    "./public/experience-portal.js",
   ],
   theme: {
     extend: {
@@ -14,6 +16,12 @@ const config: Config = {
         serif: ['var(--font-playfair)', 'Playfair Display', 'serif'],
       },
       colors: {
+        cream: '#FDF9F6',
+        plum: '#3B1453',
+        plumDark: '#260B37',
+        magenta: '#C2187A',
+        magentaLight: '#FBE8F3',
+        ink: '#1F1A24',
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
