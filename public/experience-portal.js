@@ -89,13 +89,6 @@ window.initEstarraExperience = function () {
       mobileMenu.classList.add('hidden');
       window.scrollTo({ top: 0, behavior: 'smooth' });
       if (window.lucide) lucide.createIcons();
-
-    return () => {
-      controller.abort();
-      if (villaPlayTimer) clearInterval(villaPlayTimer);
-      if (orbitSpinTimer) clearInterval(orbitSpinTimer);
-    };
-};
     }
 
     navButtons.forEach(btn => {
@@ -250,13 +243,6 @@ window.initEstarraExperience = function () {
         </article>
       `).join('');
       if (window.lucide) lucide.createIcons();
-
-    return () => {
-      controller.abort();
-      if (villaPlayTimer) clearInterval(villaPlayTimer);
-      if (orbitSpinTimer) clearInterval(orbitSpinTimer);
-    };
-};
     }
 
     document.getElementById('hubFilters').addEventListener('click', (e) => {
@@ -368,13 +354,6 @@ window.initEstarraExperience = function () {
         </div>
       `;
       if (window.lucide) lucide.createIcons();
-
-    return () => {
-      controller.abort();
-      if (villaPlayTimer) clearInterval(villaPlayTimer);
-      if (orbitSpinTimer) clearInterval(orbitSpinTimer);
-    };
-};
     }
 
     problemButtons.addEventListener('click', (e) => {
@@ -488,13 +467,6 @@ window.initEstarraExperience = function () {
         }, 1800);
       }
       if (window.lucide) lucide.createIcons();
-
-    return () => {
-      controller.abort();
-      if (villaPlayTimer) clearInterval(villaPlayTimer);
-      if (orbitSpinTimer) clearInterval(orbitSpinTimer);
-    };
-};
     });
 
     // Smooth scroll-linked villa building on Home page
@@ -536,13 +508,6 @@ window.initEstarraExperience = function () {
       modeBuildBtn.classList.remove('bg-plum', 'text-white', 'shadow-sm');
       modeBuildBtn.classList.add('text-plum');
       if (window.lucide) lucide.createIcons();
-
-    return () => {
-      controller.abort();
-      if (villaPlayTimer) clearInterval(villaPlayTimer);
-      if (orbitSpinTimer) clearInterval(orbitSpinTimer);
-    };
-};
     });
 
     // 360° Drag-to-Orbit / Tilt + Lighting + Hotspots
@@ -590,13 +555,6 @@ window.initEstarraExperience = function () {
         }, 40);
       }
       if (window.lucide) lucide.createIcons();
-
-    return () => {
-      controller.abort();
-      if (villaPlayTimer) clearInterval(villaPlayTimer);
-      if (orbitSpinTimer) clearInterval(orbitSpinTimer);
-    };
-};
     });
 
     const LIGHTING_FILTERS = {
@@ -830,13 +788,6 @@ window.initEstarraExperience = function () {
         </div>
       `;
       if (window.lucide) lucide.createIcons();
-
-    return () => {
-      controller.abort();
-      if (villaPlayTimer) clearInterval(villaPlayTimer);
-      if (orbitSpinTimer) clearInterval(orbitSpinTimer);
-    };
-};
     }
 
     document.getElementById('plotLookupBtn').addEventListener('click', () => {
