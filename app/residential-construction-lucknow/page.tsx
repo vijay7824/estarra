@@ -192,7 +192,7 @@ export default function ResidentialConstructionPage() {
             <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs sm:text-sm font-semibold tracking-wide">
                 <Sparkles className="w-4 h-4 text-amber-600" />
-                Trusted by 350+ Homeowners in Lucknow | 15+ Years Experience
+                Trusted by 350+ Homeowners in Lucknow | 16+ Years Founder Experience
               </div>
 
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-900 leading-tight">

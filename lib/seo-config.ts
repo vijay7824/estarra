@@ -1,5 +1,5 @@
 export const SITE_CONFIG = {
-  name: "Estarra",
+  name: "ESTARRA",
   companyName: "Estarra Group (by Ishtika Engineers)",
   phoneDisplay: "+91 78000 74443",
   phoneRaw: "7800074443",
@@ -9,7 +9,7 @@ export const SITE_CONFIG = {
   whatsappUrl: "https://wa.me/917800074443",
   email: "info@estarra.in",
   address: {
-    street: "Plot No 15 Banshi Vihar Campwell Road Balaganj",
+    street: "Plot No. 115, Banshi Vihar, Azad Nagar",
     city: "Lucknow",
     state: "Uttar Pradesh",
     postalCode: "226003",
@@ -20,8 +20,8 @@ export const SITE_CONFIG = {
 
 export const SEO_PAGES = {
   home: {
-    title: "Estarra | Premium Construction & Engineering Company in Lucknow",
-    description: "Estarra is Lucknow's premier construction company specializing in residential homes, turnkey villas, and architectural planning with 15+ years of engineering excellence.",
+    title: "ESTARRA | Premium Construction & Engineering Company in Lucknow",
+    description: "ESTARRA is Lucknow's engineering-led construction company specializing in residential homes, turnkey villas, and architectural planning with 16+ years of founder civil engineering experience.",
     canonical: `${SITE_CONFIG.siteUrl}/`,
     keywords: ["construction company lucknow", "builders in lucknow", "home construction lucknow", "estarra group", "civil contractor lucknow"],
   },

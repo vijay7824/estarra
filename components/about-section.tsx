@@ -8,7 +8,7 @@ import { Award, Users, Clock, CheckCircle, Star, Target } from "lucide-react";
 const achievements = [
   { icon: Award, title: "Award-Winning", description: "Multiple industry recognitions" },
   { icon: Users, title: "Expert Team", description: "50+ skilled professionals" },
-  { icon: Clock, title: "15+ Years", description: "Proven track record" },
+  { icon: Clock, title: "16+ Years", description: "Proven track record" },
   { icon: CheckCircle, title: "Quality First", description: "Uncompromising standards" }
 ];
 
@@ -44,7 +44,7 @@ export default function AboutSection() {
             </span>
           </div>
           <h2 className="text-4xl lg:text-6xl font-black text-black mb-6">
-            Building Dreams <span className="text-gradient"> Since 2010 </span>  
+            ESTARRA <span className="text-gradient"> Since 2015 </span>  
           </h2>
           <p className="text-xl text-black max-w-3xl mx-auto">
             With over 15 years of excellence in construction and engineering, we transform visions into reality.

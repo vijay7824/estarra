@@ -301,7 +301,7 @@ export default function ContactSection() {
                   <div className="w-8 h-8 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 shrink-0">
                     <Award className="w-4 h-4" />
                   </div>
-                  <span className="text-gray-700 text-sm font-medium">15+ years of excellence</span>
+                  <span className="text-gray-700 text-sm font-medium">16+ years of engineering excellence</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 shrink-0">

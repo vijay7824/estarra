@@ -18,8 +18,8 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://estarra.in"),
-  title: "Estarra | Premium Construction & Engineering Company in Lucknow",
-  description: "Estarra is Lucknow's premier construction company specializing in residential homes, turnkey villas, and architectural planning with 15+ years of engineering excellence.",
+  title: "ESTARRA | Premium Construction & Engineering Company in Lucknow",
+  description: "ESTARRA is Lucknow's engineering-led construction company specializing in residential homes, turnkey villas, and architectural planning with 16+ years of founder civil engineering experience.",
   icons: {
     icon: "/assets/estarra_logo.svg",
     apple: "/assets/estarra_logo.svg",

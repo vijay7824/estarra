@@ -49,7 +49,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-gray-300 leading-relaxed text-sm">
-              Building dreams with 15+ years of excellence in residential and turnkey construction across Lucknow. From 3D planning to key handover, we deliver quality that lasts.
+              Building dreams with 16+ years of engineering excellence in residential and turnkey construction across Lucknow. From 3D planning to key handover, we deliver quality that lasts.
             </p>
             <div className="text-sm text-gray-400">
               <p className="font-semibold text-gray-300">Powered by Ishtika Engineers</p>
@@ -123,7 +123,7 @@ export default function Footer() {
               <div className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-amber-400 mt-1 flex-shrink-0" />
                 <div>
-                  <span className="text-gray-300 text-sm">Plot No 15 Banshi Vihar Campwell Road Balaganj </span>
+                  <span className="text-gray-300 text-sm">Plot No. 115, Banshi Vihar, Azad Nagar, Lucknow – 226003</span>
                   <p className="text-xs text-gray-400">Lucknow, Uttar Pradesh</p>
                 </div>
               </div>
@@ -148,10 +148,10 @@ export default function Footer() {
         <div className="py-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="text-center md:text-left">
             <p className="text-gray-400 text-sm">
-              © {currentYear} Estarra Group. All rights reserved.
+              © {currentYear} ESTARRA. All rights reserved.
             </p>
             <p className="text-gray-500 text-xs mt-1">
-              Powered by Ishtika Engineers | Lucknow House Construction Since 2010
+              ESTARRA Since 2015 | Founder Civil Engineering Experience Since 2010
             </p>
           </div>
 
