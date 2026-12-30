@@ -47,7 +47,7 @@ export default function AboutSection() {
             ESTARRA <span className="text-gradient"> Since 2015 </span>  
           </h2>
           <p className="text-xl text-black max-w-3xl mx-auto">
-            With over 15 years of excellence in construction and engineering, we transform visions into reality.
+            With 16+ years of excellence in construction and engineering, we transform visions into reality.
           </p>
         </AnimatedSection>
 
